@@ -10,7 +10,7 @@
 - Öğrenci No: 250053429
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: mehmetap
-- GitHub Repo Linki: https://github.com/mehmetap/MehmetCanS-tsatan-250053429-Big-hotel-nesne-y-nelimli-progamlama-devi-chapter-1
+- GitHub Repo Linki: https://github.com/mehmetap/bpr217-odev1-250053429
 
 nesne yönelimli progamlama dersi ödevi otel komsetti
 
